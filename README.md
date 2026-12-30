@@ -34,9 +34,9 @@ Works on Android 9 and newer, on phones with a 64-bit ARM processor. To update, 
 
 ## Skill for Claude
 
-With [mathsound-skill.zip](https://github.com/anahirniak/MathSound/releases/latest/download/mathsound-skill.zip), Claude can write, change and check MathSound songs for you. Then just ask, for example "Make me a calm MathSound song with a music box".
+With [mathsound-skill.zip](https://github.com/anahirniak/MathSound/releases/latest/download/mathsound-skill.zip), Claude can write, change and check MathSound songs for you. It knows every setting: formulas, sounds, knobs, sliders and colors. Then just ask, for example "Make me a calm MathSound song with a music box".
 
 - Claude app: add the zip as a skill in the settings.
 - Claude Code: unzip it into `~/.claude/skills`.
 
-Claude gives you a `.json` file. Open it in MathSound with Open.
+Claude gives you a `.json` file. Load it in MathSound with Load. If MathSound is on the same computer, Claude can also put it into the song menu.

@@ -2,6 +2,8 @@
 
 Equations you can hear. Type a formula where x is time and y is the note, and listen to it.
 
+Songs can have up to 10,000 formulas, each with any note or any exact frequency: `hz(440)`. Load a WAV recording of your voice and MathSound turns it into formulas that speak.
+
 ## Windows
 
 Download [MathSound-Setup.exe](https://github.com/anahirniak/MathSound/releases/latest/download/MathSound-Setup.exe), or paste this into PowerShell:
